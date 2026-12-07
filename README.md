@@ -20,6 +20,12 @@ Um dos primeiros testes verifica que não há alertas quando está tudo abaixo d
 ```
 python -m pytest -v
 ```
+## Docker
+Pra quem quiser o Docker logo abaixo estará os comandos
+```
+docker build -t monitor-sistema .
+docker run --rm monitor-sistema
+```
 ## Tecnologias 
 
 - Python
