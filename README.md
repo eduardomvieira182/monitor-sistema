@@ -1,3 +1,15 @@
 # Monitor de Sistema
 
 Um programa em Python que mostra o uso de CPU, RAM e disco e avisa quando passam de um limite.
+
+## Como usar
+```
+git clone https://github.com/eduardomvieira182/monitor-sistema.git
+cd monitor-sistema
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+python monitor.py
+python monitor.py --cpu 90 --ram 50 --disco 80
+python monitor.py --help
+```
