@@ -1,0 +1,30 @@
+# Nome que aparece no separador "Actions" do GitHub
+name: CI
+
+# QUANDO corre: a cada push e a cada pull request
+on: [push, pull_request]
+
+jobs:
+  testes:
+    # Máquina virtual Linux que o GitHub empresta
+    runs-on: ubuntu-latest
+
+    # Passos, executados por ordem
+    steps:
+      - name: Obter o código do repositório
+        uses: actions/checkout@v7
+
+      - name: Instalar Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.14"
+
+      - name: Instalar dependências
+        run: pip install -r requirements.txt
+
+      - name: Correr os testes
+        run: python -m pytest -v
+
+       # Verifica se o monitor funciona com limites de CPU, RAM e disco a 100%
+      - name: Correr o monitor
+        run: python monitor.py --cpu 100 --ram 100 --disco 100
