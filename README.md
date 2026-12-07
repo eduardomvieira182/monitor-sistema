@@ -27,3 +27,6 @@ python -m pytest -v
 - argparse
 - pytest
 - GitHub Actions
+
+## O que aprendi 
+Como esse foi um dos meus primeiros projetos, a primeira coisa que aprendi foi como usar as funções na prática, como fazer a verificação de uma pipeline, como programar com o python e me aprofundei mais com o GitHub e por último como implementar ferramentas.
