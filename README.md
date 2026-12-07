@@ -20,3 +20,10 @@ Um dos primeiros testes verifica que não há alertas quando está tudo abaixo d
 ```
 python -m pytest -v
 ```
+## Tecnologias 
+
+- Python
+- psutil
+- argparse
+- pytest
+- GitHub Actions
