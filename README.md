@@ -1,4 +1,5 @@
 # Monitor de Sistema
+![CI](https://github.com/eduardomvieira182/monitor-sistema/actions/workflows/ci.yml/badge.svg)
 
 Um programa em Python que mostra o uso de CPU, RAM e disco e avisa quando passam de um limite.
 
