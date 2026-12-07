@@ -15,8 +15,7 @@ python monitor.py --help
 ```
 ## Testes
 
-Um dos primeiros testes verifica que não há alertas quando está tudo abaixo do limite
-O outro verifica que há alertas quando a CPU passa dos limites
+Um dos primeiros testes verifica que não há alertas quando está tudo abaixo do limite. O outro verifica que há alertas quando a CPU passa dos limites
 ```
 python -m pytest -v
 ```
